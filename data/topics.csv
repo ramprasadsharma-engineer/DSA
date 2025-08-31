@@ -1,0 +1,19 @@
+topic_id,topic_name
+1,Arrays
+2,Strings
+3,Searching & Sorting
+4,Bit Manipulation
+5,Recursion
+6,Linked List
+7,Sliding Window & Two Pointers
+8,Stack
+9,Monotonic Stack
+10,Queues
+11,Priority queues
+12,Trees
+13,Heaps
+14,Graph Algorithms
+15,Hashing
+16,Backtracking
+17,Greedy
+18,DP
